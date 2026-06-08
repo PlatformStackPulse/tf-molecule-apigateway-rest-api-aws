@@ -22,3 +22,8 @@ output "stage_arn" {
   description = "ARN of the stage"
   value       = module.stage.arn
 }
+
+output "root_resource_id" {
+  description = "Root resource ID of the REST API"
+  value       = module.rest_api.root_resource_id
+}
