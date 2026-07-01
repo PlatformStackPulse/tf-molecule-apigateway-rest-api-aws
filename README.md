@@ -1,6 +1,15 @@
 # tf-molecule-apigateway-rest-api-aws
 
-API Gateway REST API with resource, method, Lambda integration, and stage.
+Terraform molecule that provisions a complete AWS API Gateway REST API — REST API, resource, method, Lambda (proxy) integration, deployment, and stage — from a single composition of pinned atom modules.
+
+## Features
+
+- **End-to-end REST API stack** — composes six pinned atom modules (rest-api → resource → method → integration → deployment → stage) with correct `depends_on` ordering.
+- **Lambda proxy integration** — defaults to `AWS_PROXY` integration wired to a Lambda invoke ARN via `integration_uri`.
+- **Configurable method & auth** — `http_method` (defaults `ANY`) and `authorization` (`NONE`, `AWS_IAM`, `CUSTOM`, `COGNITO_USER_POOLS`).
+- **Endpoint type control** — `REGIONAL` (default), `EDGE`, or `PRIVATE`.
+- **Access logging** — stage access logs delivered to a CloudWatch log group via `access_log_destination_arn`.
+- **tf-label naming** — consistent, normalized resource IDs and tags from the shared `context` object; set `enabled = false` to create nothing.
 
 ## Usage
 
@@ -12,8 +21,10 @@ module "api" {
   environment = "prod"
   name        = "orders-api"
 
-  path_part       = "orders"
-  integration_uri = module.lambda.invoke_arn
+  # Required inputs
+  path_part                  = "orders"
+  integration_uri            = module.lambda.invoke_arn
+  access_log_destination_arn = aws_cloudwatch_log_group.api.arn
 }
 ```
 
@@ -88,3 +99,22 @@ No resources.
 | <a name="output_rest_api_id"></a> [rest\_api\_id](#output\_rest\_api\_id) | ID of the REST API |
 | <a name="output_stage_arn"></a> [stage\_arn](#output\_stage\_arn) | ARN of the stage |
 <!-- END_TF_DOCS -->
+
+## Tests
+
+Unit tests use a mock AWS provider (no AWS credentials or real resources) and assert on plan-known values only (tf-label id, the `enabled` flag, input pass-throughs).
+
+```bash
+# Unit tests (mock provider, no cloud calls)
+terraform init -backend=false
+terraform test -test-directory=tests/unit
+
+# or via the Makefile
+make test-unit
+```
+
+Integration tests (which provision real resources) live under `tests/integration` and require AWS credentials:
+
+```bash
+terraform test -test-directory=tests/integration
+```
