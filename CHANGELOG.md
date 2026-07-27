@@ -1,6 +1,20 @@
 # Changelog
 
 
+<a name="v1.1.1-fix-ci-docs-drift.8"></a>
+## [v1.1.1-fix-ci-docs-drift.8](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.0.1-feat-implement-molecule.2...v1.1.1-fix-ci-docs-drift.8) (2026-07-27)
+
+### Documentation
+
+- regenerate README with terraform-docs v0.19.0 ([204f40b](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/204f40bfaa823e960fd5edfb4541e8820bea4dcb))
+- **changelog:** update CHANGELOG.md [skip ci] ([198a6fd](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/198a6fd42305eef6c94b72d30d59a37ec684c282))
+- **changelog:** update CHANGELOG.md [skip ci] ([a59ffdd](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/a59ffdddd9b69a0fce0bf5d20d738b94aca539d8))
+
+### Features
+
+- **outputs:** expose root_resource_id from REST API atom ([#1](https://github.com/PlatformStackPulse/Terraform-module-base-template/issues/1)) ([713e11a](https://github.com/PlatformStackPulse/Terraform-module-base-template/commit/713e11a0296c19e0f8919fc70e8a8bd12239af02))
+
+
 <a name="v1.0.1-feat-implement-molecule.2"></a>
 ## [v1.0.1-feat-implement-molecule.2](https://github.com/PlatformStackPulse/Terraform-module-base-template/compare/v1.1.0...v1.0.1-feat-implement-molecule.2) (2026-05-27)
 
