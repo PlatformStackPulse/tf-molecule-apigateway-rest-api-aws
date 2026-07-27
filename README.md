@@ -106,6 +106,7 @@ No resources.
 | <a name="output_execution_arn"></a> [execution\_arn](#output\_execution\_arn) | Execution ARN of the REST API |
 | <a name="output_invoke_url"></a> [invoke\_url](#output\_invoke\_url) | Invoke URL of the stage |
 | <a name="output_rest_api_id"></a> [rest\_api\_id](#output\_rest\_api\_id) | ID of the REST API |
+| <a name="output_root_resource_id"></a> [root\_resource\_id](#output\_root\_resource\_id) | Root resource ID of the REST API |
 | <a name="output_stage_arn"></a> [stage\_arn](#output\_stage\_arn) | ARN of the stage |
 <!-- END_TF_DOCS -->
 
