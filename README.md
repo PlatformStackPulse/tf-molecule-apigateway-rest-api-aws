@@ -24,7 +24,7 @@ Terraform molecule that provisions a complete AWS API Gateway REST API — REST 
 
 ```hcl
 module "api" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-rest-api-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-apigateway-rest-api-aws.git?ref=v1.2.1"
 
   namespace   = "psp"
   environment = "prod"
@@ -53,12 +53,12 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_deployment"></a> [deployment](#module\_deployment) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-deployment-aws.git | 4ed947ea0cbf043557fc067addad3d863cd6fd1d |
-| <a name="module_integration"></a> [integration](#module\_integration) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-integration-aws.git | c9eedb8907fc0a47be8292f26ea89166546edae4 |
-| <a name="module_method"></a> [method](#module\_method) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-method-aws.git | 2eeef49f20745d13f75515f1a4c776b60163b6db |
-| <a name="module_resource"></a> [resource](#module\_resource) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-resource-aws.git | 351a91d73d68e5334160cd56ed844267e5c89d67 |
-| <a name="module_rest_api"></a> [rest\_api](#module\_rest\_api) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-rest-api-aws.git | 525d851dda8fec1e0b42caaa2192e0005db982cc |
-| <a name="module_stage"></a> [stage](#module\_stage) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-stage-aws.git | b3b4a9f27923a89773db57b84965502419e5469b |
+| <a name="module_deployment"></a> [deployment](#module\_deployment) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-deployment-aws.git | v1.1.0 |
+| <a name="module_integration"></a> [integration](#module\_integration) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-integration-aws.git | v1.1.0 |
+| <a name="module_method"></a> [method](#module\_method) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-method-aws.git | v1.1.0 |
+| <a name="module_resource"></a> [resource](#module\_resource) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-resource-aws.git | v1.1.0 |
+| <a name="module_rest_api"></a> [rest\_api](#module\_rest\_api) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-rest-api-aws.git | v1.1.0 |
+| <a name="module_stage"></a> [stage](#module\_stage) | git::https://github.com/PlatformStackPulse/tf-atom-apigateway-stage-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
